@@ -13,5 +13,5 @@
 3. O Sistema retorna que foi cadastrado com sucesso.
 
 ## Fluxo alternativo:
-2.1 O sistema encontrou algum dado no ato do cadastro incorreto.
+2.1 O sistema encontrou algum dado no ato do cadastro incorreto.                          
 2.2 O livro se encontra já cadastrado no sistema.
