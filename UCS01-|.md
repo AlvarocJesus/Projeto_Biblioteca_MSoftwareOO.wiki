@@ -1,1 +1,0 @@
-Meu pau de asas com oculos de aviador
