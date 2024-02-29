@@ -2,7 +2,7 @@
 | ----- | ------- |
 | Atores | Bibliotecário |
 | Sumário | Pode cadastrar um livro no sistema.|
-| Pré-Condições| A Biblioteca exibe a página onde o ator pode cadastrar um livro .|
+| Pré-Condições| A Biblioteca exibe a página onde o autor pode cadastrar um livro .|
 |Pós-Condições | A Biblioteca gera um formulário que será enviado para o banco de dados.|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
