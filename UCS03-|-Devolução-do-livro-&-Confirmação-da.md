@@ -16,6 +16,7 @@
 
 ## Fluxo alternativo:
 2.1 O Bibliotecário vê que o livro foi devolvido fora do prazo, e cobra multas ao Aluno
+2.2 O livro não pertence a biblioteca, sendo recusado sua devolução
 3.1 O Bibliotecário não aceita o livro pois ele está em péssimo estado.
 
 ## Fluxo de exceção:
