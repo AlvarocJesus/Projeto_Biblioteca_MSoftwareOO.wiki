@@ -1,4 +1,4 @@
-| | UCS01-Cadastro de livros |
+| | UCS01-Cadastro de livro |
 | ----- | ------- |
 | Atores | Bibliotecário |
 | Sumário | Pode cadastrar um livro no sistema.|
