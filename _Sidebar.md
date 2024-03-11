@@ -5,3 +5,6 @@
 * [UCS04 | Verificação da expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS04-%7C-Verificação-da-expiração)
 * [UCS05 | Pagar multa](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS05-%7C-Pagar-multa)
 * [UCS06 | Renovação do aluguel do livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS06-%7C-Renovação-do-aluguel-do-livro)
+
+***
+* [Diagrama de Classe](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Classes)
