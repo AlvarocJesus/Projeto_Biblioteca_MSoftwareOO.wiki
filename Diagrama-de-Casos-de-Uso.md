@@ -1,4 +1,4 @@
-![Imagem dahora](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/blob/main/imagem_final.png)
+![Imagem dahora](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/blob/main/imagem_final_v2.png)
 
 * Casos de Uso:
 1. [UCS01 | Cadastro de livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS01-%7C-Cadastro-de-livros)            
