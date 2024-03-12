@@ -1,4 +1,4 @@
-| | UCS04 - Devolução do livro & Confirmação da devolução |
+| | UCS04 - Devolução do livro |
 | ----- | ------- |
 | Atores | Aluno/Bibliotecário |
 | Sumário | O aluno devolve o livro e o bibliotecário confirma a devolução.|
