@@ -1,4 +1,4 @@
-| | UCS05 - Pagar multa |
+| | UCS07 - Pagar multa |
 | ----- | ------- |
 | Atores | Aluno |
 | Sumário | Aluno paga uma multa devido a um atraso de devolução de livro.|
