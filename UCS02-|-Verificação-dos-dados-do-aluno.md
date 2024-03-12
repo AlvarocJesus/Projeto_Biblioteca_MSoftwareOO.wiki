@@ -1,4 +1,4 @@
-| | UCS01-Verificação dos dados do aluno |
+| | UCS02-Verificação dos dados do aluno |
 | ----- | ------- |
 | Atores | Bibliotecário |
 | Sumário | Pode cadastrar um livro no sistema.|
