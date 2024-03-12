@@ -1,4 +1,4 @@
-| | UCS02-Requisição de livro |
+| | UCS03-Requisição de livros |
 | ----- | ------- |
 | Atores | Aluno/Bibliotecário |
 | Sumário | O aluno pode requisitar o aluguel de um livro ao Bibliotecário.|
