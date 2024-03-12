@@ -1,4 +1,4 @@
-| | UCS04 - Verificação da expiração |
+| | UCS05 - Verificação da expiração |
 | ----- | ------- |
 | Atores | Bibliotecário |
 | Sumário | O Bibliotecário verifica se o livro que foi alugado por um Aluno está dentro do prazo ou se deve ser aplicado as multas.|
