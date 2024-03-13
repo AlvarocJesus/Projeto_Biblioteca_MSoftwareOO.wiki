@@ -1,17 +1,16 @@
 | | UCS02-Verificação dos dados do aluno |
 | ----- | ------- |
-| Atores | Bibliotecário |
-| Sumário | Pode cadastrar um livro no sistema.|
-| Pré-Condições| A Biblioteca exibe a página onde o autor pode cadastrar um livro .|
-|Pós-Condições | A Biblioteca gera um formulário que será enviado para o banco de dados.|
+| Autores | Bibliotecário |
+| Sumário | O autor verifica os dados do aluno para que posso seguir com o empréstimo.|
+| Pré-Condições| O sistema exibe a página onde o autor pode verificar o dados do aluno.|
+|Pós-Condições | O sistema gera um formulário que será enviado para o banco de dados.|
 |Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 |Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O Bibliotecário solicita a ficha de cadastro.
-2. O Bibliotecário preenche o formulário de cadastro com as informações do livro.
-3. O Sistema retorna que foi cadastrado com sucesso.
+1. O Bibliotecário faz a requisição do formulário com os dados do aluno. 
+2. O Bibliotecário verifica os dados do aluno.
 
 ## Fluxo alternativo:
-2.1 O sistema encontrou algum dado no ato do cadastro incorreto.                          
-2.2 O livro se encontra já cadastrado no sistema.
+2.1 O sistema Não encontrou o dados do aluno.                          
+2.2 A busca do aluno não foi feita de forma correta. 
