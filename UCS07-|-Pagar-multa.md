@@ -14,5 +14,5 @@
 4. O Aluno paga a multa.
 
 ## Fluxo exceção:
-1.1 O Aluno não devolve o livro.
+1.1 O Aluno não devolve o livro.               
 4.1 O Aluno não paga a multa.
