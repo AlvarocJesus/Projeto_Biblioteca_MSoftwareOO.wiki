@@ -13,4 +13,5 @@
 * [Diagrama de Classe](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Classes)
 
 ***
+* [Diagrama de Sequência](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de sequencia | Cadastro de livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Cadastro-de-livro)
