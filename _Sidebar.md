@@ -16,3 +16,4 @@
 * [Diagrama de Sequência](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de sequencia | Cadastro de livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Cadastro-de-livro)
 * [Diagrama de sequencia | Verificar dados do aluno](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Verificar-dados-do-aluno)
+* [Diagrama de Sequência | Empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Empréstimo)
