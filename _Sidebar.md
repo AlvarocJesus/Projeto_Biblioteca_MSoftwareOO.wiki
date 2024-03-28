@@ -18,3 +18,4 @@
 * [Diagrama de sequencia | Verificar dados do aluno](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-sequencia-%7C-Verificar-dados-do-aluno)
 * [Diagrama de Sequência | Empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Empréstimo)
 * [Diagrama de Sequência | Renovação](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Renovação)
+* [Diagrama de Sequência | Verificar Expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Verificar-Expiração)
