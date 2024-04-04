@@ -20,3 +20,6 @@
 * [Diagrama de Sequência | Renovação](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Renovação)
 * [Diagrama de Sequência | Verificar Expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Verificar-Expiração)
 * [Diagrama de Sequência | Pagar multa](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Pagar-multa)
+
+***
+[Diagrama estado Livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-estado-Livro)
