@@ -1,0 +1,1 @@
+![](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/blob/main/Diagrama%20estado%20%5BClasse:%20Livro%5D.jpg?raw=true)
