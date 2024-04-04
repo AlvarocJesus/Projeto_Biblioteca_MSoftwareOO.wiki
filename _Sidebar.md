@@ -7,7 +7,7 @@
 * [UCS04 | Devolução do livro📚](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS04-%7C-Devolução-do-livro)                                   
 * [UCS05 | Verificação da expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS05-%7C-Verificação-da-expiração)                    
 * [UCS06 | Renovação do aluguel do livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS06-%7C-Renovação-do-aluguel-do-livro)  
-* [UCS07 | Pagar multa](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS07-%7C-Pagar-multa)
+* [UCS07 | Pagar multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/UCS07-%7C-Pagar-multa)
 
 ***
 * [Diagrama de Classe](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Classes)
@@ -19,7 +19,7 @@
 * [Diagrama de Sequência | Devolução](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Devolução)
 * [Diagrama de Sequência | Renovação](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Renovação)
 * [Diagrama de Sequência | Verificar Expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Verificar-Expiração)
-* [Diagrama de Sequência | Pagar multa](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Pagar-multa)
+* [Diagrama de Sequência | Pagar multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Pagar-multa)
 
 ***
 * [Diagrama estado | Livro📚](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-estado-%7C-Livro)
