@@ -24,3 +24,4 @@
 ***
 * [Diagrama de estado | Livro📚](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Livro)
 * [Diagrama de estado | Aluno👨🏻‍🎓](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Aluno)
+* [Diagrama de estado | Bibliotecário👨‍💻](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Bibliotecário)
