@@ -18,7 +18,7 @@
 * [Diagrama de Sequência | Empréstimo🧾](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Empréstimo)
 * [Diagrama de Sequência | Devolução📋](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Devolução)
 * [Diagrama de Sequência | Renovação📇](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Renovação)
-* [Diagrama de Sequência | Verificar Expiração](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Verificar-Expiração)
+* [Diagrama de Sequência | Verificar Expiração👍](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Verificar-Expiração)
 * [Diagrama de Sequência | Pagar multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Sequência-%7C-Pagar-multa)
 
 ***
