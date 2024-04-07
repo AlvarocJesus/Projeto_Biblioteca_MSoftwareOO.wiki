@@ -25,3 +25,6 @@
 * [Diagrama de estado | Livro📚](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Livro)
 * [Diagrama de estado | Aluno👨🏻‍🎓](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Aluno)
 * [Diagrama de estado | Bibliotecário👨‍💻](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Bibliotecário)
+* [Diagrama de estado | Empréstimo🤝](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C--Empréstimo)
+* [Diagrama de estado | Pessoa&usuário🧑](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Pessoa&usuário)
+* [Diagrama de estado | Multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Multa)
