@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/main/Diagrama%20de%20Atividade_Multa.jfif)
