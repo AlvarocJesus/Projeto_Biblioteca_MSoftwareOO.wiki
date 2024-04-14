@@ -30,4 +30,4 @@
 * [Diagrama de estado | Multa💸](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-estado-%7C-Multa)
 
 ***
-[Diagrama de Atividade | Empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Empréstimo)
+* [Diagrama de Atividade | Empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Empréstimo)
