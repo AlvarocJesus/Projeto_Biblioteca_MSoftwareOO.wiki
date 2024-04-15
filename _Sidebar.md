@@ -32,3 +32,5 @@
 ***
 * [Diagrama de Atividade | Empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Empréstimo)
 * [Diagrama de Atividade | Multa](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Multa)
+* [Diagrama de Atividade | Cadastrar Livro](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Cadastrar-Livro)
+* [Diagrama de Atividade | Renovar empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Renovar-empréstimo)
