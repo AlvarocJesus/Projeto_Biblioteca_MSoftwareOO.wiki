@@ -1,0 +1,1 @@
+![](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/blob/main/Atividade%20Renovar%20emprestimo.jpeg)
