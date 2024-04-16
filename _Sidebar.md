@@ -36,4 +36,4 @@
 * [Diagrama de Atividade | Renovar empréstimo](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-Atividade-%7C-Renovar-empréstimo)
 
 ***
-[Diagrama de componente e diagrama de implementação](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-componente-e-diagrama-de-implementação)
+* [Diagrama de componente e diagrama de implementação](https://github.com/AlvarocJesus/Projeto_Biblioteca_MSoftwareOO/wiki/Diagrama-de-componente-e-diagrama-de-implementação)
